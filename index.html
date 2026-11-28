@@ -38,6 +38,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
     <script>(function(){var d=document.documentElement,t,a;try{t=localStorage.getItem("theme");a=localStorage.getItem("accent")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";d.dataset.theme=t;d.dataset.accent=a||"lime"})()</script>
+    <link rel="preload" as="image" href="images/hasan-portrait.webp" type="image/webp">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -60,7 +61,7 @@
                     <small>CREATIVE DEVELOPER</small>
                 </div>
             </a>
-            <button class="theme-btn" id="themeBtn" aria-label="Switch dark / light mode"><span class="sun">☀</span><span class="moon">☾</span></button>
+            <button class="theme-btn" id="themeBtn" aria-label="Switch dark / light mode"><span class="sun">&#9728;&#xFE0E;</span><span class="moon">☾</span></button>
             <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
             <nav id="navMenu">
                 <a href="#home">Home</a>
@@ -104,15 +105,22 @@
                     </div>
                 </div>
 
-                <div class="hero-card reveal">
+                <div class="hero-card portrait-card reveal">
                     <span class="chip c1">&lt;/&gt; Code</span>
-                    <span class="chip c2">✦ Design</span>
-                    <span class="chip c3">▶ Edit</span>
+                    <span class="chip c2">&#10022; Design</span>
+                    <span class="chip c3">&#9654;&#xFE0E; Edit</span>
+                    <div class="portrait-aura" aria-hidden="true"><i class="disc"></i><i class="orbit"></i></div>
                     <div class="hero-card-top"><span>01</span><span>CREATIVE PROFILE</span></div>
-                    <div class="profile-symbol"><div class="symbol-circle">SHS</div></div>
+                    <picture class="portrait">
+                        <source srcset="images/hasan-portrait.webp" type="image/webp">
+                        <img src="images/hasan-portrait.png" alt="Portrait of Syed Hasan Shah" width="716" height="1024" fetchpriority="high" decoding="async">
+                    </picture>
                     <div class="hero-card-bottom">
-                        <strong>Developer / Designer / Editor</strong>
-                        <p>Turning ideas into digital experiences.</p>
+                        <div>
+                            <strong>Developer / Designer / Editor</strong>
+                            <p>Turning ideas into digital experiences.</p>
+                        </div>
+                        <span class="mark" aria-hidden="true"><b>S</b>H<b>S</b></span>
                     </div>
                 </div>
 
@@ -148,7 +156,7 @@
                     </article>
                     <article class="service-card reveal">
                         <div class="service-number">03</div>
-                        <div class="service-icon">▶</div>
+                        <div class="service-icon">&#9654;&#xFE0E;</div>
                         <h3>Video Editing</h3>
                         <p>Engaging video edits with smooth transitions, pacing, effects and visual storytelling for different types of content.</p>
                         <div class="tags"><span>Editing</span><span>Motion</span><span>Storytelling</span></div>
@@ -238,7 +246,7 @@
                     <p>My work combines web development, graphic design and video editing to create digital experiences that communicate ideas effectively.</p>
                     <div class="stats">
                         <div><strong>03</strong><span>Creative Fields</span></div>
-                        <div><strong>12+</strong><span>Web Projects</span></div>
+                        <div><strong>17</strong><span>Web Projects</span></div>
                         <div><strong>∞</strong><span>Ideas to Create</span></div>
                     </div>
                 </div>
@@ -256,11 +264,11 @@
                     </div>
                     <div class="contact-details">
                         <a href="mailto:syedhasanshahqadri@gmail.com">
-                            <span class="contact-icon">✉</span>
+                            <span class="contact-icon">&#9993;&#xFE0E;</span>
                             <div><small>EMAIL</small><strong>syedhasanshahqadri@gmail.com</strong></div>
                         </a>
                         <a href="tel:+923009260391">
-                            <span class="contact-icon">☎</span>
+                            <span class="contact-icon">&#9742;&#xFE0E;</span>
                             <div><small>PHONE</small><strong>0300 9260391</strong></div>
                         </a>
                         <div>
