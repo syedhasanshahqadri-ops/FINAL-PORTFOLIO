@@ -209,3 +209,33 @@ nav.active{opacity:1;pointer-events:auto;transform:none}
 .footer-logo>span.mark{height:50px;min-width:62px;font-size:20px;border-radius:14px}
 .dev{display:inline-flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px;color:var(--text)}
 .dev .mark{height:26px;min-width:36px;padding:0 6px;font-size:11px;border-radius:8px;box-shadow:none}
+
+/* ===== HERO PORTRAIT: the photo stands on an accent disc inside the card, so it follows the theme and accent colour ===== */
+.hero-card.portrait-card{min-height:0;aspect-ratio:5/6;width:100%;max-width:520px;justify-self:end;padding:26px}
+.portrait-aura{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}
+.portrait-aura::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--a2) 55%,transparent) 1px,transparent 1.5px);background-size:22px 22px;-webkit-mask-image:radial-gradient(75% 62% at 50% 40%,#000,transparent);mask-image:radial-gradient(75% 62% at 50% 40%,#000,transparent);opacity:.6}
+.portrait-aura .disc{position:absolute;left:50%;top:41%;width:72%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:linear-gradient(155deg,var(--a1),var(--a2) 52%,var(--a3));box-shadow:0 34px 70px var(--glow),inset 0 -26px 60px rgba(0,0,0,.26);opacity:.86}
+[data-theme=light] .portrait-aura .disc{opacity:.95}
+.portrait-aura .orbit{position:absolute;left:50%;top:41%;width:90%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;border:1px dashed color-mix(in srgb,var(--a2) 65%,transparent);animation:pspin 46s linear infinite}
+.portrait-aura .orbit::after{content:"";position:absolute;top:-5px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:var(--a1);box-shadow:0 0 16px var(--a1)}
+@keyframes pspin{to{rotate:360deg}}
+.portrait{position:absolute;left:50%;bottom:58px;width:69%;translate:-50% 0;transform:translateZ(60px);pointer-events:none}
+.portrait img{width:100%;height:auto;display:block;-webkit-mask-image:linear-gradient(#000 86%,transparent);mask-image:linear-gradient(#000 86%,transparent);filter:drop-shadow(0 24px 26px rgba(0,0,0,.4)) drop-shadow(0 0 20px color-mix(in srgb,var(--a2) 28%,transparent));animation:pfloat 6s ease-in-out infinite}
+[data-theme=light] .portrait img{filter:drop-shadow(0 22px 24px rgba(11,70,56,.28)) drop-shadow(0 0 18px color-mix(in srgb,var(--a2) 24%,transparent))}
+@keyframes pfloat{50%{translate:0 -8px}}
+.portrait-card .hero-card-top{position:relative;transform:translateZ(90px)}
+.portrait-card .hero-card-bottom{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;border-radius:20px;border:1px solid var(--border);background:color-mix(in srgb,var(--bg2) 94%,transparent);box-shadow:0 14px 30px rgba(0,0,0,.2);transform:translateZ(90px)}
+.portrait-card .hero-card-bottom .mark{flex:none;height:32px;min-width:44px;font-size:12px;border-radius:10px;box-shadow:none}
+.portrait-card .chip{top:56%}
+.portrait-card::before,.portrait-card::after{display:none}
+@media(max-width:850px){
+.hero-card.portrait-card{min-height:0;max-width:460px;justify-self:center;margin-inline:auto}
+}
+@media(max-width:600px){
+.hero-card.portrait-card{padding:20px}
+.portrait{bottom:50px}
+.portrait-card .hero-card-bottom{left:10px;right:10px;bottom:10px;padding:11px 14px;border-radius:16px}
+.portrait-card .hero-card-bottom strong{font-size:15px}
+.portrait-card .hero-card-bottom p{font-size:11.5px;margin-top:3px}
+.portrait-card .hero-card-bottom .mark{height:28px;min-width:38px;font-size:11px}
+}
