@@ -1,7 +1,7 @@
 /* Service worker for the SHS portfolio.
    - Everything below is saved on the first visit, so the whole site opens offline.
    - Bump VERSION whenever you change any file, so visitors get the new copy. */
-const VERSION = "shs-portfolio-v1";
+const VERSION = "shs-portfolio-v2";
 const CACHE = VERSION;
 
 const PRECACHE = [
@@ -26,6 +26,8 @@ const PRECACHE = [
   "images/ecommerce-web.jpg",
   "images/food-web.jpg",
   "images/graphic-work.jpg",
+  "images/hasan-portrait.png",
+  "images/hasan-portrait.webp",
   "images/gym-web.jpg",
   "images/hotel-web.jpg",
   "images/it-company-web.jpg",
