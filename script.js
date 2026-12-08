@@ -183,3 +183,22 @@ if (fine) {
         el.addEventListener("mouseleave", () => el.style.transform = "");
     });
 }
+
+// WhatsApp message form
+const waForm = document.getElementById("waForm");
+if (waForm) {
+    const waError = document.getElementById("waError");
+    waForm.addEventListener("submit", e => {
+        e.preventDefault();
+        const name = waForm.elements.name.value.trim();
+        const msg = waForm.elements.message.value.trim();
+        if (!name || !msg) {
+            waError.textContent = "Please enter your name and your message first.";
+            waError.hidden = false;
+            return;
+        }
+        waError.hidden = true;
+        const text = `Hello Hasan, my name is ${name}.\n\n${msg}`;
+        window.open("https://wa.me/923009260391?text=" + encodeURIComponent(text), "_blank", "noopener");
+    });
+}
