@@ -138,6 +138,16 @@ nav a:hover{color:var(--text)}nav a:hover::after{transform:scaleX(1)}
 .stats strong{display:block;font-family:"Manrope",sans-serif;font-size:38px;background:linear-gradient(120deg,var(--a1),var(--a3));-webkit-background-clip:text;background-clip:text;color:transparent}
 .stats span{font-size:11px;color:var(--muted);font-weight:600}
 
+/* contact message form */
+.msg-form{grid-column:1/-1;position:relative;display:grid;gap:10px;padding:28px;border-radius:22px;background:var(--card);border:1px solid var(--border)}
+.msg-form h3{font-family:"Manrope",sans-serif;font-size:22px}
+.msg-sub{color:var(--muted);font-size:13px;line-height:1.6;margin-bottom:6px}
+.msg-form label{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--muted);margin-top:6px}
+.msg-form input,.msg-form textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--border);background:var(--bg2);color:var(--text);font:inherit;font-size:14px;resize:vertical;transition:border-color .3s,box-shadow .3s}
+.msg-form input:focus,.msg-form textarea:focus{outline:none;border-color:var(--a2);box-shadow:0 0 0 3px var(--glow)}
+.msg-form .btn{justify-self:start;margin-top:10px;cursor:pointer;border:0}
+.msg-error{color:#ff6b6b;font-size:12px;font-weight:700}
+@media(max-width:600px){.msg-form{padding:20px 16px}.msg-form .btn{justify-self:stretch;justify-content:center}}
 /* contact */
 .contact-box{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:54px;border-radius:34px;border:2px solid transparent;background:linear-gradient(var(--bg2),var(--bg2)) padding-box,linear-gradient(120deg,var(--a1),var(--a2),var(--a3)) border-box;box-shadow:0 0 70px var(--glow);position:relative;overflow:hidden}
 .contact-box::before{content:"";position:absolute;width:300px;height:300px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(circle at 30% 30%,var(--a1),var(--a2) 50%,transparent 70%);opacity:.35;animation:bob 7s ease-in-out infinite}
