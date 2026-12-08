@@ -276,6 +276,16 @@
                             <div><small>LOCATION</small><strong>Pakistan</strong></div>
                         </div>
                     </div>
+                    <form class="msg-form" id="waForm" novalidate>
+                        <h3>Send me a message</h3>
+                        <p class="msg-sub">Tell me your name and what you need &mdash; it opens straight in my WhatsApp.</p>
+                        <label for="waName">Your name</label>
+                        <input type="text" id="waName" name="name" placeholder="e.g. Ali Khan" autocomplete="name" maxlength="80" required>
+                        <label for="waMsg">Your message</label>
+                        <textarea id="waMsg" name="message" rows="4" placeholder="Write your message here..." maxlength="1000" required></textarea>
+                        <p class="msg-error" id="waError" role="alert" hidden></p>
+                        <button type="submit" class="btn primary-btn magnetic">Send on WhatsApp &rarr;</button>
+                    </form>
                 </div>
             </div>
         </section>
