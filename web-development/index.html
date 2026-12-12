@@ -27,25 +27,11 @@
         .project-btn.alt{background:color-mix(in srgb,var(--cyan) 10%,transparent);border:1px solid var(--cyan);color:var(--cyan);padding:12px 17px}
         .project-btn.alt:hover{background:color-mix(in srgb,var(--cyan) 18%,transparent)}
 
-        /* ranked list: number 1 is the featured, full-width card; the last card also takes a full row so the grid never ends with a gap */
-        .project-card:last-child{grid-column:1/-1}
-        .project-card.featured{grid-column:1/-1}
-        .featured .card-inner{display:grid;grid-template-columns:1.05fr 1fr}
-        .featured .project-image{height:100%;min-height:430px}
-        .featured .project-content{align-self:center;padding:36px}
-        .featured .project-content h2{font-size:34px}
-        .project-card:last-child .card-inner{display:grid;grid-template-columns:1.05fr 1fr}
-        .project-card:last-child .project-image{height:100%;min-height:340px}
-        .project-card:last-child .project-content{align-self:center;padding:36px}
+        /* all project cards are the same size, side by side */
+        .project-card:last-child:nth-child(odd){grid-column:auto}
         .pick{position:absolute;right:17px;bottom:17px;padding:6px 12px;border-radius:30px;font-size:10px;font-weight:800;letter-spacing:1px;color:var(--text);background:rgba(5,11,24,.7);border:1px solid var(--cyan);backdrop-filter:blur(10px);transform:translateZ(40px)}
         [data-theme=light] .pick{background:rgba(255,255,255,.9)}
         .rank-note{max-width:560px;color:var(--muted);font-size:12px;line-height:1.7;margin-top:14px;padding-left:14px;border-left:2px solid var(--cyan)}
-        @media(max-width:850px){
-            .featured .card-inner,.project-card:last-child .card-inner{display:block}
-            .featured .project-image,.project-card:last-child .project-image{height:260px;min-height:0}
-            .featured .project-content,.project-card:last-child .project-content{padding:28px}
-            .featured .project-content h2{font-size:27px}
-        }
     </style>
 </head>
 <body>
@@ -83,7 +69,7 @@
                     <p class="eyebrow reveal">01 / WEB DEVELOPMENT</p>
                     <h1 class="reveal">My Web <span>Development Work</span></h1>
                     <p class="hero-text reveal">A collection of websites I've created using modern web development techniques, responsive layouts and creative visual design. Nine of them are full-stack, with a live staff panel connected to a Firebase database, and four are games you can play right in the browser.</p>
-                    <p class="rank-note reveal">Ranked by overall value: full-stack business sites with a live staff panel come first, then web apps and tools, then games. Inside each group, depth of features, real-world use and finish decide the order.</p>
+                    <p class="rank-note reveal">My top picks come first, followed by the full-stack business sites with a live staff panel, then web apps and tools, then games.</p>
                     <div class="stats reveal">
                         <div><b data-count="18">0</b><small>Projects</small></div>
                         <div><b data-count="9">0</b><small>Staff panels</small></div>
@@ -128,12 +114,40 @@
 
                 <div class="projects-grid">
 
-                <!-- 01 SHAHS' COLLECTION -->
-                <article class="project-card featured reveal" data-tilt style="--h:352">
+                <!-- 01 AI HUB -->
+                <article class="project-card reveal" data-tilt style="--h:110">
+                    <div class="card-inner">
+                        <div class="project-image">
+                            <img src="../images/ai-hub-web.jpg" alt="AI Hub project" loading="lazy" onerror="this.style.display='none'">
+                            <span class="project-number">01</span>
+                            <div class="glare"></div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-type">WEB DESIGN / JAVASCRIPT</span>
+                            <h2>AI Hub</h2>
+                            <p>A multilingual AI workspace interface with a clean chat layout, light and dark modes and English, Urdu, Roman Urdu and Hindi options.</p>
+                            <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PWA</span></div>
+                            <div class="project-actions">
+                                <a href="https://syedhasanshahqadri-ops.github.io/ai-hub/" target="_blank" rel="noopener" class="project-btn magnetic">View Live Website <span>↗</span></a>
+                                <a href="https://github.com/syedhasanshahqadri-ops/ai-hub" target="_blank" rel="noopener" class="project-btn ghost magnetic">Code <span>↗</span></a>
+                            </div>
+                            <details class="case">
+                                <summary>Case study</summary>
+                                <div class="case-body">
+                                    <p><b>Challenge</b>Make an AI chat workspace that feels natural for Urdu and Hindi speakers too.</p>
+                                    <p><b>What I built</b>A clean chat layout with light and dark modes, English, Urdu, Roman Urdu and Hindi options, and installable web app support.</p>
+                                </div>
+                            </details>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- 02 SHAHS' COLLECTION -->
+                <article class="project-card reveal" data-tilt style="--h:352">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="https://syedhasanshahqadri-ops.github.io/SHAHS-COLLECTION/img/brand/og-image.jpg" alt="Shahs' Collection attars, perfumes and watches website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">01</span>
+                            <span class="project-number">02</span>
                             <span class="badge">Full-stack</span>
                             <span class="pick">TOP RATED</span>
                             <div class="glare"></div>
@@ -159,12 +173,12 @@
                     </div>
                 </article>
 
-                <!-- 02 E-COMMERCE -->
+                <!-- 03 E-COMMERCE -->
                 <article class="project-card reveal" data-tilt style="--h:235">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/ecommerce-web.jpg" alt="E-commerce website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">02</span>
+                            <span class="project-number">03</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -189,12 +203,12 @@
                     </div>
                 </article>
 
-                <!-- 03 PIZZA 2000 -->
+                <!-- 04 PIZZA 2000 -->
                 <article class="project-card reveal" data-tilt style="--h:157">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/pizza-web.png" alt="Pizza 2000 website project" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://syedhasanshahqadri-ops.github.io/PIZZA-2000/assets/og-pizza2000.png'}else{this.style.display='none'}">
-                            <span class="project-number">03</span>
+                            <span class="project-number">04</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -219,12 +233,12 @@
                     </div>
                 </article>
 
-                <!-- 04 FOOD -->
+                <!-- 05 FOOD -->
                 <article class="project-card reveal" data-tilt style="--h:47">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/food-web.jpg" alt="Food website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">04</span>
+                            <span class="project-number">05</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -249,12 +263,12 @@
                     </div>
                 </article>
 
-                <!-- 05 HOTEL -->
+                <!-- 06 HOTEL -->
                 <article class="project-card reveal" data-tilt style="--h:94">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/hotel-web.jpg" alt="Hotel website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">05</span>
+                            <span class="project-number">06</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -279,12 +293,12 @@
                     </div>
                 </article>
 
-                <!-- 06 IT COMPANY -->
+                <!-- 07 IT COMPANY -->
                 <article class="project-card reveal" data-tilt style="--h:282">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/it-company-web.jpg" alt="IT company website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">06</span>
+                            <span class="project-number">07</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -309,12 +323,12 @@
                     </div>
                 </article>
 
-                <!-- 07 GYM -->
+                <!-- 08 GYM -->
                 <article class="project-card reveal" data-tilt style="--h:141">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/gym-web.jpg" alt="Gym website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">07</span>
+                            <span class="project-number">08</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -339,12 +353,12 @@
                     </div>
                 </article>
 
-                <!-- 08 CLOTHING -->
+                <!-- 09 CLOTHING -->
                 <article class="project-card reveal" data-tilt style="--h:16">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/clothing-web.jpg" alt="Hasan's Collection clothing website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">08</span>
+                            <span class="project-number">09</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -369,12 +383,12 @@
                     </div>
                 </article>
 
-                <!-- 09 QUIZ WEBSITE -->
+                <!-- 10 QUIZ WEBSITE -->
                 <article class="project-card reveal" data-tilt style="--h:188">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/quiz-web.jpg" alt="Quiz website project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">09</span>
+                            <span class="project-number">10</span>
                             <span class="badge">Full-stack</span>
                             <div class="glare"></div>
                         </div>
@@ -399,12 +413,12 @@
                     </div>
                 </article>
 
-                <!-- 10 HISTORY OF ISLAM -->
+                <!-- 11 HISTORY OF ISLAM -->
                 <article class="project-card reveal" data-tilt style="--h:204">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/history-of-islam-web.jpg" alt="History of Islam website project" loading="lazy" onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://syedhasanshahqadri-ops.github.io/HISTORY-OF-ISLAM/og/og-image.jpg'}else{this.style.display='none'}">
-                            <span class="project-number">10</span>
+                            <span class="project-number">11</span>
                             <div class="glare"></div>
                         </div>
                         <div class="project-content">
@@ -427,12 +441,12 @@
                     </div>
                 </article>
 
-                <!-- 11 THE QUIZ ARENA -->
+                <!-- 12 THE QUIZ ARENA -->
                 <article class="project-card reveal" data-tilt style="--h:210">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="https://syedhasanshahqadri-ops.github.io/The-Quiz-Arena/assets/og-image.png?v=2" alt="The Quiz Arena quiz game" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">11</span>
+                            <span class="project-number">12</span>
                             <div class="glare"></div>
                         </div>
                         <div class="project-content">
@@ -455,12 +469,12 @@
                     </div>
                 </article>
 
-                <!-- 12 WORDQUEST -->
+                <!-- 13 WORDQUEST -->
                 <article class="project-card reveal" data-tilt style="--h:175">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="https://syedhasanshahqadri-ops.github.io/WordQuest/og-image.png" alt="WordQuest word search game for kids" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">12</span>
+                            <span class="project-number">13</span>
                             <span class="badge game">Game</span>
                             <div class="glare"></div>
                         </div>
@@ -484,12 +498,12 @@
                     </div>
                 </article>
 
-                <!-- 13 WEATHER -->
+                <!-- 14 WEATHER -->
                 <article class="project-card reveal" data-tilt style="--h:63">
                     <div class="card-inner">
                         <div class="project-image">
                             <img src="../images/weather-web.jpg" alt="Weather and currency dashboard project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">13</span>
+                            <span class="project-number">14</span>
                             <div class="glare"></div>
                         </div>
                         <div class="project-content">
@@ -506,34 +520,6 @@
                                 <div class="case-body">
                                     <p><b>Challenge</b>Show live weather and currency rates together in one clean place.</p>
                                     <p><b>What I built</b>Live API data, city search, a card-based interface and light and dark themes.</p>
-                                </div>
-                            </details>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- 14 AI HUB -->
-                <article class="project-card reveal" data-tilt style="--h:110">
-                    <div class="card-inner">
-                        <div class="project-image">
-                            <img src="../images/ai-hub-web.jpg" alt="AI Hub project" loading="lazy" onerror="this.style.display='none'">
-                            <span class="project-number">14</span>
-                            <div class="glare"></div>
-                        </div>
-                        <div class="project-content">
-                            <span class="project-type">WEB DESIGN / JAVASCRIPT</span>
-                            <h2>AI Hub</h2>
-                            <p>A multilingual AI workspace interface with a clean chat layout, light and dark modes and English, Urdu, Roman Urdu and Hindi options.</p>
-                            <div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>PWA</span></div>
-                            <div class="project-actions">
-                                <a href="https://syedhasanshahqadri-ops.github.io/ai-hub/" target="_blank" rel="noopener" class="project-btn magnetic">View Live Website <span>↗</span></a>
-                                <a href="https://github.com/syedhasanshahqadri-ops/ai-hub" target="_blank" rel="noopener" class="project-btn ghost magnetic">Code <span>↗</span></a>
-                            </div>
-                            <details class="case">
-                                <summary>Case study</summary>
-                                <div class="case-body">
-                                    <p><b>Challenge</b>Make an AI chat workspace that feels natural for Urdu and Hindi speakers too.</p>
-                                    <p><b>What I built</b>A clean chat layout with light and dark modes, English, Urdu, Roman Urdu and Hindi options, and installable web app support.</p>
                                 </div>
                             </details>
                         </div>
